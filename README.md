@@ -16,14 +16,7 @@ It talks to any S3-compatible provider, not just AWS.
 
 ## Example
 
-s3-uploader-go
---file /path/to/file
---bucket my-backups
---key backups/2025-01-15/file
---endpoint https://s3.cloud.ru
---region ru-central-1
---access-key YOUR_ACCESS_KEY
---secret-key YOUR_SECRET_KEY
+Run it like this: `s3-uploader-go --file /path/to/file --bucket my-backups --key backups/2025-01-15/file --endpoint https://s3.cloud.ru --region ru-central-1 --access-key YOUR_ACCESS_KEY --secret-key YOUR_SECRET_KEY`
 
 ## Building
 
