@@ -1,0 +1,10 @@
+# Build outputs
+/s3-uploader-go
+/s3-uploader-go.exe
+/dist/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
